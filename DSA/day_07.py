@@ -26,8 +26,6 @@ else:
 
 # missing
 
-#
-
 arr=[3,4,6]
 
 max_num=max(arr)

@@ -10,12 +10,12 @@ for p in price:
    profit = p - min_price
 
    if p>max_price:
-      max_pric=p
+      max_price=p
 print(p)
 
 #Contains Duplicate
 
-num=[3,4,5]
+num=[3,4,6]
 if len(num)!=len(set(num)):
    print(True)
 else:
