@@ -45,3 +45,28 @@ if arr[i]==0:
     arr.insert(0,1)
 
 print(arr)
+
+#sort color
+
+def color(num):
+    low=0
+    high=len(num)-1
+    mid=0
+
+    while mid<=high:
+        if num[mid]==0:
+            num[low],num[mid]=num[mid],num[low]
+            low+=1
+            mid+=1
+
+        elif num[mid]==1:
+            mid+=1
+
+        else:
+            num[high],num[mid]=num[mid],num[high]
+            high-=1
+    return num
+
+num=[2,3,1,5,6]
+color(num)
+print(num)
